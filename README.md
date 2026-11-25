@@ -14,7 +14,7 @@
 ### 最近在写
 
 <!-- RECENT_WORK:START -->
-- 最近没有新的公开提交；可能正在安静地构思下一行。
+- `11-26 03:42` 在 [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) 合并 [#2958 feat(pumpkin): add /perf command](https://github.com/Pumpkin-MC/Pumpkin/pull/2958)
 <!-- RECENT_WORK:END -->
 
 ### 两件作品
