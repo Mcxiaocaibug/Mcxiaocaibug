@@ -14,6 +14,7 @@
 ### 最近在写
 
 <!-- RECENT_WORK:START -->
+- `11-28 09:34` 在 [AzureDreamWebsite](https://github.com/Mcxiaocaibug/AzureDreamWebsite) 提交 [chore: polish UI details, switch copy to Pumpkin, and update Netlify log](https://github.com/Mcxiaocaibug/AzureDreamWebsite/commit/2ea732719c9b982fcab48e01e63604914fdcafc6)
 - `11-26 03:42` 在 [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) 合并 [#2958 feat(pumpkin): add /perf command](https://github.com/Pumpkin-MC/Pumpkin/pull/2958)
 <!-- RECENT_WORK:END -->
 
