@@ -14,6 +14,7 @@
 ### 最近在写
 
 <!-- RECENT_WORK:START -->
+- `12-13 13:31` 在 [Cyletix/CyIME](https://github.com/Cyletix/CyIME) 发起 [#1040 fix(security): 修复 #1033–#1038 六个安全问题（反馈解包路径、数字记忆、触觉参数、分享插件激活、DEBUG 日志、分享](https://github.com/Cyletix/CyIME/pull/1040)
 - `12-12 18:09` 在 [AzureDreamWebsite](https://github.com/Mcxiaocaibug/AzureDreamWebsite) 提交 [Merge opt-font stylist-2](https://github.com/Mcxiaocaibug/AzureDreamWebsite/commit/7af738cd8ad0907c5e26e2c98a75ede4bdcea83f)
 - `12-12 13:21` 在 [AzureDreamWebsite](https://github.com/Mcxiaocaibug/AzureDreamWebsite) 提交 [Merge opt-r3 artisan](https://github.com/Mcxiaocaibug/AzureDreamWebsite/commit/145ff99467a0866b26267773e7d163e25364ff73)
 - `11-28 09:34` 在 [AzureDreamWebsite](https://github.com/Mcxiaocaibug/AzureDreamWebsite) 提交 [chore: polish UI details, switch copy to Pumpkin, and update Netlify log](https://github.com/Mcxiaocaibug/AzureDreamWebsite/commit/2ea732719c9b982fcab48e01e63604914fdcafc6)
