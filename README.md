@@ -14,10 +14,11 @@
 ### 最近在写
 
 <!-- RECENT_WORK:START -->
+- `01-01 18:56` 在 [cpa-zcode](https://github.com/Mcxiaocaibug/cpa-zcode) 提交 [feat: release v0.3.2 adding ZCode management_api panel UI and routes](https://github.com/Mcxiaocaibug/cpa-zcode/commit/602445dd942bc384a507f9a18ed443ce9fcf69b3)
+- `01-01 18:34` 在 [cpa-zcode](https://github.com/Mcxiaocaibug/cpa-zcode) 提交 [feat: release v0.3.0 with daily Start Plan claim, review fixes, and conc](https://github.com/Mcxiaocaibug/cpa-zcode/commit/67053b54502c6b2f86b4eed4697903f78cf28374)
+- `12-31 16:28` 在 [AzureDreamWebsite](https://github.com/Mcxiaocaibug/AzureDreamWebsite) 提交 [Merge opt-bg shader-artisan FXAA and Metal AA fix](https://github.com/Mcxiaocaibug/AzureDreamWebsite/commit/261c0056ad04e1bbdb6e14e49552a84c5f610030)
 - `12-27 12:58` 在 [CyIME](https://github.com/Mcxiaocaibug/CyIME) 提交 [fix(security): 恢复备份时丢掉类型不对的振动参数，读取时类型不对按默认值 (#1035)](https://github.com/Mcxiaocaibug/CyIME/commit/806a0d9d32d005191973ebe690ee9abcc4fc8af9)
 - `12-13 13:31` 在 [Cyletix/CyIME](https://github.com/Cyletix/CyIME) 发起 [#1040 fix(security): 修复 #1033–#1038 六个安全问题（反馈解包路径、数字记忆、触觉参数、分享插件激活、DEBUG 日志、分享](https://github.com/Cyletix/CyIME/pull/1040)
-- `12-12 18:09` 在 [AzureDreamWebsite](https://github.com/Mcxiaocaibug/AzureDreamWebsite) 提交 [Merge opt-font stylist-2](https://github.com/Mcxiaocaibug/AzureDreamWebsite/commit/7af738cd8ad0907c5e26e2c98a75ede4bdcea83f)
-- `12-12 13:21` 在 [AzureDreamWebsite](https://github.com/Mcxiaocaibug/AzureDreamWebsite) 提交 [Merge opt-r3 artisan](https://github.com/Mcxiaocaibug/AzureDreamWebsite/commit/145ff99467a0866b26267773e7d163e25364ff73)
 <!-- RECENT_WORK:END -->
 
 ### 两件作品
